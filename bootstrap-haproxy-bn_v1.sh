@@ -52,7 +52,7 @@ else
   VERIFY_LINE="verify none"
 fi
 
-declare -a EXT_HOSTS INT_HOSTS NODE_IPS NODE_PORTS
+EXT_HOSTS=(); INT_HOSTS=(); NODE_IPS=(); NODE_PORTS=()
 echo
 info "Добавь хотя бы один сервис (внешнее имя -> нода)."
 while true; do
